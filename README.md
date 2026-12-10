@@ -93,9 +93,4 @@ Change or remove this default account before using the app with real or sensitiv
 | `signature.png` | Image placed on generated PDFs when present |
 | `electricity_bills.db` | Local database used by the app |
 
-## Before publishing to GitHub
 
-- Do not commit `electricity_bills.db` if it contains personal or real customer data. Add it to `.gitignore`.
-- Only publish `signature.png` if you have permission to share it.
-- Do not commit your virtual environment (`venv/`) or Python cache files (`__pycache__/`).
-- The file named `streamlit run app.csv` contains the launch command `streamlit run app.py`; it is not required to run the app.
